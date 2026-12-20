@@ -26,7 +26,7 @@ def welcome(name: str):
     return {"message": f"welcome {name}"}
 
 @app.get("/square/{number}")
-def sqaure(number: int):
+def square(number: int):
     return {
         "number" : number,
         "square" : number*number
