@@ -1,5 +1,7 @@
 # URL Shortener
 
+Open the [browser interface](http://127.0.0.1:8000/ui/) after starting the server. HTML, CSS and JavaScript live in `frontend/`. The browser saves links and management tokens in local storage for this origin.
+
 A FastAPI service that creates short links, redirects visitors, and tracks how many redirects the server issued. Links can have custom aliases and expiration dates. A per-link management token protects statistics and deletion.
 
 ## Run locally
