@@ -1,0 +1,31 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f8f7f3;color:#21213a;font:16px/1.5 system-ui}
+header,main{width:min(940px,90%);margin:auto}
+header,.intro,.heading,.link,.row{display:flex;align-items:center;justify-content:space-between;gap:16px}
+header{padding:26px 0;border-bottom:1px solid #ddddd9}
+strong{font-size:23px;letter-spacing:-1px}
+i{display:inline-block;background:#6241d7;border-radius:10px;color:white;padding:0 9px;font-style:normal}
+a,.sub{color:#573ac7;font-weight:600;text-decoration:none}
+.intro{padding:52px 0 32px}
+svg{width:24%;margin-right:4%}
+small{letter-spacing:2px;color:#6443db;font-weight:700}
+h1{font:normal clamp(46px,7vw,82px)/1.04 Georgia;letter-spacing:-.055em;margin:12px 0}
+em{color:#6443db}
+p,span{color:#666478;margin:4px 0 16px}
+form,.link{background:white;border:1px solid #e2e0dc;border-radius:20px;padding:28px;box-shadow:0 6px 18px #27214c06}
+label{display:block;font-size:14px;font-weight:600;flex:1;min-width:0}
+span{font-size:13px;font-weight:400}
+.row{margin-top:20px;align-items:end}
+input,select,button{font:inherit;border:1px solid #d7d6df;border-radius:10px;padding:12px;background:white;color:inherit}
+input,select{display:block;width:100%;margin-top:8px;height:48px;font-size:16px;font-weight:400}
+button{cursor:pointer;background:#6040d0;color:white;border:0;font-weight:600;min-height:48px;padding:0 22px}
+button:hover{filter:brightness(.87)}
+.sub{background:none;font-size:14px;padding:0 5px}
+#notice{color:#5839be;margin:12px 0;overflow-wrap:anywhere}
+.heading{margin-top:36px}
+h2{margin:0;letter-spacing:-.8px}
+.link{margin-bottom:12px;padding:18px;flex-wrap:wrap}
+.link div{flex:1;min-width:150px;overflow-wrap:anywhere}
+.link p{font-size:14px;margin:4px 0}
+#links:empty:after{content:"Your first short link will appear here.";display:block;border:1px dashed #ccc9d4;padding:28px;text-align:center;color:#676375;border-radius:14px}
+@media(max-width:640px){.row{display:grid;grid-template-columns:1fr}svg{display:none}form{padding:18px}.intro{padding:30px 0 10px}.link{gap:8px}.link div{flex-basis:100%}}
