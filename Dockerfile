@@ -3,6 +3,7 @@ WORKDIR /app
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 COPY url_shortener/ ./url_shortener/
+COPY frontend/ ./frontend/
 COPY main.py .
 RUN useradd --create-home appuser
 USER appuser
