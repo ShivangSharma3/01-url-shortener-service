@@ -12,7 +12,7 @@ Use Python 3.11+ and SQLite 3.35+ or run the PostgreSQL and Redis stack with Doc
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-python -m uvicorn main:app --reload
+python -m uvicorn core.main:app --reload
 ```
 
 SQLite creates `links.db` in the working directory. Links survive application restarts. Open [Swagger UI](http://127.0.0.1:8000/docs) to explore the API.
@@ -50,7 +50,7 @@ Unknown, expired and deleted links return 404. Invalid input returns 422. An occ
 
 | Path | Responsibility |
 | --- | --- |
-| `main.py` | Uvicorn entry point |
+| `core/main.py` | Uvicorn entry point |
 | `url_shortener/api.py` | Application lifecycle, routes, database transactions and Redis access |
 | `url_shortener/database.py` | SQL table and active-link query conditions |
 | `url_shortener/schemas.py` | URL, alias and expiration validation |
